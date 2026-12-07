@@ -1,0 +1,36 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+build/
+
+# Run data is committed (logs, manifests, results) except these:
+# per-run git worktrees and the task repo they branch from (regenerable, nested git)
+work/runs/
+work/task-repo/
+work/smoke/
+# the interactive test's isolated Claude config and screen captures can hold
+# part of the API key (Claude Code's key-approval list and prompt)
+work/interactive/claude-config/
+work/interactive/*.screen.log
+# receiver runtime files
+work/receiver.pid
+work/receiver.out
+# the full-day test (Nov 15): same reasons as the interactive test
+work/daytest/claude-config/
+work/daytest/sessions/*.screen.log
+work/daytest/receiver.out
+work/midnight/claude-config/
+work/midnight/*.screen.log
+work/midnight/receiver.out
+work/cc-2.1.325/
+work/telemetry_off_otel*/cfg-*/
+work/telemetry_off_otel*/cwd-*/
+work/telemetry_off_otel*/receiver.out
+work/telemetry_off_desktop_env/*/cfg-*/
+work/telemetry_off_desktop_env/*/cwd-*/
+work/telemetry_off_desktop_env/*/receiver.out
+work/draft_doc_text.txt
+
+.private/
