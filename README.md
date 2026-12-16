@@ -40,7 +40,8 @@ summary to paste into an email. `docs/for-funders.md` says what to ask for;
 Chris Graham, AI x Epistemics Research Sprint (Track 2, Trust Infrastructure),
 Apart Research, November 2026. Python 3.9+, standard library only. MIT license.
 
-**Paper:** the Sprint report (link to be added on submission).
+**Paper:** [A Record the Author Doesn't Write: Checking AI Agent Usage Reports for Completeness](paper/PAPER.pdf),
+submitted to the Sprint on November 15, 2026.
 
 ## What you'll see
 
